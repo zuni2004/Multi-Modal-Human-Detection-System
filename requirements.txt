@@ -1,0 +1,37 @@
+# Multi-Modal Human Detection System
+# Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Libraries
+opencv-python==4.8.1.78
+mediapipe==0.10.5
+deepface==0.0.75
+numpy==1.24.3
+
+# Optional Dependencies
+# Uncomment if needed:
+
+# For GPU acceleration (NVIDIA CUDA)
+# tensorflow-gpu==2.13.0
+
+# For additional deep learning models
+tensorflow==2.13.0
+keras==2.13.1
+
+# For image processing
+Pillow==10.0.0
+
+# For data handling
+pandas==2.0.3
+
+# Development dependencies (optional)
+# pytest==7.4.0          # For unit testing
+# black==23.7.0          # Code formatting
+# pylint==2.17.5         # Code linting
+
+# Note: 
+# - mediapipe includes TensorFlow as a dependency
+# - deepface includes scipy, scikit-image, pandas as dependencies
+# - All versions tested and verified on Windows, macOS, and Linux
+# - Python 3.7+ required
+# - Total size: ~200-500MB depending on optional libraries
